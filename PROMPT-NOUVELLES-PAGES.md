@@ -1,8 +1,10 @@
 # Prompt : générer de nouvelles pages SEO pour prefably.app
 
-> Avant de lancer : remplace `{{NOMBRE}}` par le nombre de pages voulu (ex. 5), et `{{THEME}}` par le type de page si tu veux l'imposer (ex. « alternatives », « comparatifs », « guides » ; sinon laisse vide).
+Tu écris 10 pages web pour le site prefably.app. Types possibles : « alternatives », « comparatif », « guide » et « classement ». Répartis-les librement entre ces types, en gardant au moins une page de chaque type demandé.
 
-Tu écris {{NOMBRE}} pages web de comparaison, d'alternatives ou de guide pour le site prefably.app. Tu n'as pas accès au code : tout ce dont tu as besoin est dans ce prompt. Tu fais les recherches sur les concurrents, puis tu écris chaque page en HTML complet.
+Avant d'écrire quoi que ce soit, regarde ce qui est déjà fait : ouvre le dépôt `prefably-seo-pages` (dossiers `alternatives/`, `compare/` et le guide à la racine) et lis les pages existantes. Ne refais pas un sujet déjà traité, et ne copie aucun de leurs passages.
+
+Tu n'as pas accès au code du site : tout ce dont tu as besoin est dans ce prompt. Tu fais les recherches sur les concurrents, puis tu écris chaque page en HTML complet.
 
 ## 1. Ce que Prefably est (seule source sur notre produit)
 - Générateur d'assets IA pour jeux vidéo : 9 types d'assets (icônes, textures avec normal maps, props 3D exportés en GLB, terrains, scripts C#, menus UI Toolkit, musiques, effets sonores, voix).
@@ -15,7 +17,7 @@ Tu écris {{NOMBRE}} pages web de comparaison, d'alternatives ou de guide pour l
 - Pas d'API publique annoncée. Les plans Pro et Ultra peuvent brancher leurs propres clés de fournisseur IA : ce n'est PAS une API Prefably. Ne dis jamais que Prefably a une API.
 - Pas de rigging ni d'animation 3D, pas d'outil d'animation de sprites, pas d'entraînement de modèle sur mesure.
 
-## 2. Pages déjà publiées (ne pas les refaire, ne pas copier leur texte)
+## 2. Pages déjà publiées (à lire dans le dépôt avant de commencer)
 - Alternatives : /alternatives/ludo-ai, /alternatives/meshy, /alternatives/scenario, /alternatives/leonardo, /alternatives/midjourney, /alternatives/recraft, /alternatives/tripo, /alternatives/layer, /alternatives/pixellab
 - Comparatifs : /compare/meshy, /compare/ludo-ai, /compare/scenario, /compare/layer, /compare/pixellab, /compare/leonardo, /compare/midjourney, /compare/tripo
 - Guide : /best-ai-game-asset-generators
@@ -55,6 +57,15 @@ Pour chaque concurrent, va chercher sur son site officiel : types d'assets, mote
 6. Choose [concurrent] if … ; Choose Prefably if …
 7. FAQ de 4 ou 5 questions.
 8. Sources et marques.
+
+### Page « classement » (1 000 à 1 400 mots)
+Une liste classée d'outils pour un besoin précis (par exemple « meilleurs générateurs de sprites pour Unity » ou « meilleurs outils de musique pour jeux indés »).
+1. Fil d'Ariane, H1 avec le besoin, chapô qui dit sur quels critères on classe.
+2. Critères : une liste courte (4 ou 5), chacun avec sa définition et la source où on le vérifie.
+3. Classement : de 5 à 7 outils, un par section (150 à 200 mots) : ce qu'il fait bien, ses limites, son prix, « Best for ». Pas de note chiffrée inventée : l'ordre suit les critères, et le texte le justifie.
+4. Tableau récapitulatif, une colonne par critère.
+5. Prefably figure dans le classement quand il est pertinent, identifié comme notre produit, avec ses limites.
+6. FAQ de 4 ou 5 questions. Sources et marques.
 
 ### Page « guide » (1 800 à 2 200 mots)
 1. Comment on a choisi les outils (et le fait que Prefably en fait partie).
